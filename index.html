@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Redirecting...</title>
+  <script>
+    var userAgent = navigator.userAgent || navigator.vendor || window.opera;
+
+    var androidLink = "https://play.google.com/store/apps/details?id=com.setel.app";
+    var iosLink = "https://apps.apple.com/my/app/setel/id1473866495";
+    var fallbackLink = "https://www.setel.com";
+
+    if (/android/i.test(userAgent)) {
+      window.location.href = androidLink;
+    } else if (/iPad|iPhone|iPod/.test(userAgent) && !window.MSStream) {
+      window.location.href = iosLink;
+    } else {
+      window.location.href = fallbackLink;
+    }
+  </script>
+</head>
+<body>
+  <p>Redirecting you to Setel...</p>
+</body>
+</html>
