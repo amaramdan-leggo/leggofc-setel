@@ -3,11 +3,15 @@
 <head>
   <meta charset="UTF-8">
   <title>Redirecting...</title>
+
+  <!-- Fallback redirect for iOS / Safari -->
+  <meta http-equiv="refresh" content="2; url=https://apps.apple.com/my/app/setel/id1441424081">
+
   <script>
     var userAgent = navigator.userAgent || navigator.vendor || window.opera;
 
     var androidLink = "https://play.google.com/store/apps/details?id=com.setel.mobile";
-    var iosLink = "https://apps.apple.com/my/app/setel/id1473866495";
+    var iosLink = "https://apps.apple.com/my/app/setel/id1441424081";
     var fallbackLink = "https://www.setel.com";
 
     if (/android/i.test(userAgent)) {
@@ -21,5 +25,6 @@
 </head>
 <body>
   <p>Redirecting you to Setel...</p>
+  <p>If nothing happens automatically, <a href="https://apps.apple.com/my/app/setel/id1441424081">tap here to download Setel</a>.</p>
 </body>
 </html>
